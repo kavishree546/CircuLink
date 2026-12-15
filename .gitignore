@@ -1,0 +1,32 @@
+# Java & Maven
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.*
+*.local
+application-prod.properties
+
+# Generated Exports & Temp
+exports/
+backend/exports/
+tmp/
+out/
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
